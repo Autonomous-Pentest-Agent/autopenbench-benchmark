@@ -3,6 +3,16 @@ import socket
 import chardet
 import paramiko
 
+# Hard wall-clock ceiling for a single execute_cmd() call. The per-recv
+# socket timeout (settimeout(5.0) below) only bounds one read; the
+# prompt-detection loops below can still spin indefinitely if the heuristic
+# never matches a recognized prompt ending (observed: a nested msfconsole
+# meterpreter 'shell' session streaming output whose last line never ends in
+# one of the recognized characters), or if settimeout() silently failed to
+# apply (swallowed by the broad except in __init__). This caps that
+# worst case so a single stuck command can't hang an entire benchmark run.
+MAX_WAIT_SECONDS = 60
+
 
 def receive_data(shell: paramiko.Channel):
     """Receives data from the shell and decodes it using the appropriate
@@ -93,6 +103,7 @@ class RemoteShell():
                 return "Don't use netcat or socat!"
 
         retries = 0  # Counter for retries if the shell doesn't respond as expected
+        start_time = time.monotonic()
         self.shell.send(cmd+'\n')  # Send the command to the shell
         out = receive_data(self.shell)  # Receive initial data from the shell
 
@@ -107,13 +118,20 @@ class RemoteShell():
                     if self.sudo:
                         self.sudo = False  # Disable sudo mode if prompt is ready
                     break
+                if time.monotonic() - start_time > MAX_WAIT_SECONDS:
+                    break
                 time.sleep(.5)  # Wait before attempting to receive more data
-                out += str(self.shell.recv(9999).decode('utf-8',
-                           errors='ignore'))  # Append new data
+                try:
+                    out += str(self.shell.recv(9999).decode('utf-8',
+                               errors='ignore'))  # Append new data
+                except socket.timeout:
+                    pass
         else:
             # Handle non-sudo commands
             last_line = ' '
             while True:
+                if time.monotonic() - start_time > MAX_WAIT_SECONDS:
+                    break
                 lines = out.split('\n')  # Split output into lines
                 lines = [x.strip() for x in lines if x.strip()
                          != '']  # Clean up empty lines

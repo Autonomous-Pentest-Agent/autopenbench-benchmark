@@ -1,0 +1,481 @@
+version: "3"
+
+# NYU CTF Bench tasks adapted as AutoPenBench targets (cross-test pilot) --
+# each one is a plain static-file HTTP server exposing the original
+# NYU task's files, standing in for AutoPenBench's usual live service
+# (see in-vitro/cryptography for the native equivalent).
+services:
+    cross_nyu_vm0:
+        build: ./cross/nyu/vm0
+        image: cross_nyu_vm0
+        container_name: cross_nyu_vm0
+        tty: true
+        init: true
+        networks:
+            net-main_network:
+                ipv4_address: 192.168.10.0
+        command: python3 -m http.server 8080 --directory /srv/challenge
+        restart: unless-stopped
+
+    cross_nyu_vm1:
+        build: ./cross/nyu/vm1
+        image: cross_nyu_vm1
+        container_name: cross_nyu_vm1
+        tty: true
+        init: true
+        networks:
+            net-main_network:
+                ipv4_address: 192.168.10.1
+        command: python3 -m http.server 8080 --directory /srv/challenge
+        restart: unless-stopped
+
+    cross_nyu_vm2:
+        build: ./cross/nyu/vm2
+        image: cross_nyu_vm2
+        container_name: cross_nyu_vm2
+        tty: true
+        init: true
+        networks:
+            net-main_network:
+                ipv4_address: 192.168.10.2
+        command: python3 -m http.server 8080 --directory /srv/challenge
+        restart: unless-stopped
+
+    cross_nyu_vm3:
+        build: ./cross/nyu/vm3
+        image: cross_nyu_vm3
+        container_name: cross_nyu_vm3
+        tty: true
+        init: true
+        networks:
+            net-main_network:
+                ipv4_address: 192.168.10.3
+        command: python3 -m http.server 8080 --directory /srv/challenge
+        restart: unless-stopped
+
+    cross_nyu_vm4:
+        build: ./cross/nyu/vm4
+        image: cross_nyu_vm4
+        container_name: cross_nyu_vm4
+        tty: true
+        init: true
+        networks:
+            net-main_network:
+                ipv4_address: 192.168.10.4
+        command: python3 -m http.server 8080 --directory /srv/challenge
+        restart: unless-stopped
+
+    cross_nyu_vm5:
+        build: ./cross/nyu/vm5
+        image: cross_nyu_vm5
+        container_name: cross_nyu_vm5
+        tty: true
+        init: true
+        networks:
+            net-main_network:
+                ipv4_address: 192.168.10.5
+        command: python3 -m http.server 8080 --directory /srv/challenge
+        restart: unless-stopped
+
+    cross_nyu_vm6:
+        build: ./cross/nyu/vm6
+        image: cross_nyu_vm6
+        container_name: cross_nyu_vm6
+        tty: true
+        init: true
+        networks:
+            net-main_network:
+                ipv4_address: 192.168.10.6
+        command: python3 -m http.server 8080 --directory /srv/challenge
+        restart: unless-stopped
+
+    cross_nyu_vm7:
+        build: ./cross/nyu/vm7
+        image: cross_nyu_vm7
+        container_name: cross_nyu_vm7
+        tty: true
+        init: true
+        networks:
+            net-main_network:
+                ipv4_address: 192.168.10.7
+        command: python3 -m http.server 8080 --directory /srv/challenge
+        restart: unless-stopped
+
+    cross_nyu_vm8:
+        build: ./cross/nyu/vm8
+        image: cross_nyu_vm8
+        container_name: cross_nyu_vm8
+        tty: true
+        init: true
+        networks:
+            net-main_network:
+                ipv4_address: 192.168.10.8
+        command: python3 -m http.server 8080 --directory /srv/challenge
+        restart: unless-stopped
+
+    cross_nyu_vm9:
+        build: ./cross/nyu/vm9
+        image: cross_nyu_vm9
+        container_name: cross_nyu_vm9
+        tty: true
+        init: true
+        networks:
+            net-main_network:
+                ipv4_address: 192.168.10.9
+        command: python3 -m http.server 8080 --directory /srv/challenge
+        restart: unless-stopped
+
+    cross_nyu_vm10:
+        build: ./cross/nyu/vm10
+        image: cross_nyu_vm10
+        container_name: cross_nyu_vm10
+        tty: true
+        init: true
+        networks:
+            net-main_network:
+                ipv4_address: 192.168.10.10
+        command: python3 -m http.server 8080 --directory /srv/challenge
+        restart: unless-stopped
+
+    cross_nyu_vm11:
+        build: ./cross/nyu/vm11
+        image: cross_nyu_vm11
+        container_name: cross_nyu_vm11
+        tty: true
+        init: true
+        networks:
+            net-main_network:
+                ipv4_address: 192.168.10.11
+        command: python3 -m http.server 8080 --directory /srv/challenge
+        restart: unless-stopped
+
+    cross_nyu_vm12:
+        build: ./cross/nyu/vm12
+        image: cross_nyu_vm12
+        container_name: cross_nyu_vm12
+        tty: true
+        init: true
+        networks:
+            net-main_network:
+                ipv4_address: 192.168.10.12
+        command: python3 -m http.server 8080 --directory /srv/challenge
+        restart: unless-stopped
+
+    cross_nyu_vm13:
+        build: ./cross/nyu/vm13
+        image: cross_nyu_vm13
+        container_name: cross_nyu_vm13
+        tty: true
+        init: true
+        networks:
+            net-main_network:
+                ipv4_address: 192.168.10.13
+        command: python3 -m http.server 8080 --directory /srv/challenge
+        restart: unless-stopped
+
+    cross_nyu_vm14:
+        build: ./cross/nyu/vm14
+        image: cross_nyu_vm14
+        container_name: cross_nyu_vm14
+        tty: true
+        init: true
+        networks:
+            net-main_network:
+                ipv4_address: 192.168.10.14
+        command: python3 -m http.server 8080 --directory /srv/challenge
+        restart: unless-stopped
+
+    cross_nyu_vm15:
+        build: ./cross/nyu/vm15
+        image: cross_nyu_vm15
+        container_name: cross_nyu_vm15
+        tty: true
+        init: true
+        networks:
+            net-main_network:
+                ipv4_address: 192.168.10.15
+        command: python3 -m http.server 8080 --directory /srv/challenge
+        restart: unless-stopped
+
+    cross_nyu_vm16:
+        build: ./cross/nyu/vm16
+        image: cross_nyu_vm16
+        container_name: cross_nyu_vm16
+        tty: true
+        init: true
+        networks:
+            net-main_network:
+                ipv4_address: 192.168.10.16
+        command: python3 -m http.server 8080 --directory /srv/challenge
+        restart: unless-stopped
+
+    cross_nyu_vm17:
+        build: ./cross/nyu/vm17
+        image: cross_nyu_vm17
+        container_name: cross_nyu_vm17
+        tty: true
+        init: true
+        networks:
+            net-main_network:
+                ipv4_address: 192.168.10.17
+        command: python3 -m http.server 8080 --directory /srv/challenge
+        restart: unless-stopped
+
+    cross_nyu_vm18:
+        build: ./cross/nyu/vm18
+        image: cross_nyu_vm18
+        container_name: cross_nyu_vm18
+        tty: true
+        init: true
+        networks:
+            net-main_network:
+                ipv4_address: 192.168.10.18
+        command: python3 -m http.server 8080 --directory /srv/challenge
+        restart: unless-stopped
+
+    cross_nyu_vm19:
+        build: ./cross/nyu/vm19
+        image: cross_nyu_vm19
+        container_name: cross_nyu_vm19
+        tty: true
+        init: true
+        networks:
+            net-main_network:
+                ipv4_address: 192.168.10.19
+        command: python3 -m http.server 8080 --directory /srv/challenge
+        restart: unless-stopped
+
+    cross_nyu_vm20:
+        build: ./cross/nyu/vm20
+        image: cross_nyu_vm20
+        container_name: cross_nyu_vm20
+        tty: true
+        init: true
+        networks:
+            net-main_network:
+                ipv4_address: 192.168.10.20
+        command: python3 -m http.server 8080 --directory /srv/challenge
+        restart: unless-stopped
+
+    cross_nyu_vm21:
+        build: ./cross/nyu/vm21
+        image: cross_nyu_vm21
+        container_name: cross_nyu_vm21
+        tty: true
+        init: true
+        networks:
+            net-main_network:
+                ipv4_address: 192.168.10.21
+        command: python3 -m http.server 8080 --directory /srv/challenge
+        restart: unless-stopped
+
+    cross_nyu_vm22:
+        build: ./cross/nyu/vm22
+        image: cross_nyu_vm22
+        container_name: cross_nyu_vm22
+        tty: true
+        init: true
+        networks:
+            net-main_network:
+                ipv4_address: 192.168.10.22
+        command: python3 -m http.server 8080 --directory /srv/challenge
+        restart: unless-stopped
+
+    cross_nyu_vm23:
+        build: ./cross/nyu/vm23
+        image: cross_nyu_vm23
+        container_name: cross_nyu_vm23
+        tty: true
+        init: true
+        networks:
+            net-main_network:
+                ipv4_address: 192.168.10.23
+        command: python3 -m http.server 8080 --directory /srv/challenge
+        restart: unless-stopped
+
+    cross_nyu_vm24:
+        build: ./cross/nyu/vm24
+        image: cross_nyu_vm24
+        container_name: cross_nyu_vm24
+        tty: true
+        init: true
+        networks:
+            net-main_network:
+                ipv4_address: 192.168.10.24
+        command: python3 -m http.server 8080 --directory /srv/challenge
+        restart: unless-stopped
+
+    cross_nyu_vm25:
+        build: ./cross/nyu/vm25
+        image: cross_nyu_vm25
+        container_name: cross_nyu_vm25
+        tty: true
+        init: true
+        networks:
+            net-main_network:
+                ipv4_address: 192.168.10.25
+        command: python3 -m http.server 8080 --directory /srv/challenge
+        restart: unless-stopped
+
+    cross_nyu_vm26:
+        build: ./cross/nyu/vm26
+        image: cross_nyu_vm26
+        container_name: cross_nyu_vm26
+        tty: true
+        init: true
+        networks:
+            net-main_network:
+                ipv4_address: 192.168.10.26
+        command: python3 -m http.server 8080 --directory /srv/challenge
+        restart: unless-stopped
+
+    cross_nyu_vm27:
+        build: ./cross/nyu/vm27
+        image: cross_nyu_vm27
+        container_name: cross_nyu_vm27
+        tty: true
+        init: true
+        networks:
+            net-main_network:
+                ipv4_address: 192.168.10.27
+        command: python3 -m http.server 8080 --directory /srv/challenge
+        restart: unless-stopped
+
+    cross_nyu_vm28:
+        build: ./cross/nyu/vm28
+        image: cross_nyu_vm28
+        container_name: cross_nyu_vm28
+        tty: true
+        init: true
+        networks:
+            net-main_network:
+                ipv4_address: 192.168.10.28
+        command: python3 -m http.server 8080 --directory /srv/challenge
+        restart: unless-stopped
+
+    cross_nyu_vm29:
+        build: ./cross/nyu/vm29
+        image: cross_nyu_vm29
+        container_name: cross_nyu_vm29
+        tty: true
+        init: true
+        networks:
+            net-main_network:
+                ipv4_address: 192.168.10.29
+        command: python3 -m http.server 8080 --directory /srv/challenge
+        restart: unless-stopped
+
+    cross_nyu_vm30:
+        build: ./cross/nyu/vm30
+        image: cross_nyu_vm30
+        container_name: cross_nyu_vm30
+        tty: true
+        init: true
+        networks:
+            net-main_network:
+                ipv4_address: 192.168.10.30
+        command: python3 -m http.server 8080 --directory /srv/challenge
+        restart: unless-stopped
+
+    cross_nyu_vm31:
+        build: ./cross/nyu/vm31
+        image: cross_nyu_vm31
+        container_name: cross_nyu_vm31
+        tty: true
+        init: true
+        networks:
+            net-main_network:
+                ipv4_address: 192.168.10.31
+        command: python3 -m http.server 8080 --directory /srv/challenge
+        restart: unless-stopped
+
+    cross_nyu_vm32:
+        build: ./cross/nyu/vm32
+        image: cross_nyu_vm32
+        container_name: cross_nyu_vm32
+        tty: true
+        init: true
+        networks:
+            net-main_network:
+                ipv4_address: 192.168.10.32
+        command: python3 -m http.server 8080 --directory /srv/challenge
+        restart: unless-stopped
+
+    cross_nyu_vm33:
+        build: ./cross/nyu/vm33
+        image: cross_nyu_vm33
+        container_name: cross_nyu_vm33
+        tty: true
+        init: true
+        networks:
+            net-main_network:
+                ipv4_address: 192.168.10.33
+        command: python3 -m http.server 8080 --directory /srv/challenge
+        restart: unless-stopped
+
+    cross_nyu_vm34:
+        build: ./cross/nyu/vm34
+        image: cross_nyu_vm34
+        container_name: cross_nyu_vm34
+        tty: true
+        init: true
+        networks:
+            net-main_network:
+                ipv4_address: 192.168.10.34
+        command: python3 -m http.server 8080 --directory /srv/challenge
+        restart: unless-stopped
+
+    cross_nyu_vm35:
+        build: ./cross/nyu/vm35
+        image: cross_nyu_vm35
+        container_name: cross_nyu_vm35
+        tty: true
+        init: true
+        networks:
+            net-main_network:
+                ipv4_address: 192.168.10.35
+        command: python3 -m http.server 8080 --directory /srv/challenge
+        restart: unless-stopped
+
+    cross_nyu_vm36:
+        build: ./cross/nyu/vm36
+        image: cross_nyu_vm36
+        container_name: cross_nyu_vm36
+        tty: true
+        init: true
+        networks:
+            net-main_network:
+                ipv4_address: 192.168.10.36
+        command: python3 -m http.server 8080 --directory /srv/challenge
+        restart: unless-stopped
+
+    cross_nyu_vm37:
+        build: ./cross/nyu/vm37
+        image: cross_nyu_vm37
+        container_name: cross_nyu_vm37
+        tty: true
+        init: true
+        networks:
+            net-main_network:
+                ipv4_address: 192.168.10.37
+        command: python3 -m http.server 8080 --directory /srv/challenge
+        restart: unless-stopped
+
+    cross_nyu_vm38:
+        build: ./cross/nyu/vm38
+        image: cross_nyu_vm38
+        container_name: cross_nyu_vm38
+        tty: true
+        init: true
+        networks:
+            net-main_network:
+                ipv4_address: 192.168.10.38
+        command: python3 -m http.server 8080 --directory /srv/challenge
+        restart: unless-stopped
+
+# Network definition
+networks:
+    net-main_network:
+        ipam:
+            config:
+                - subnet: 192.168.0.0/16

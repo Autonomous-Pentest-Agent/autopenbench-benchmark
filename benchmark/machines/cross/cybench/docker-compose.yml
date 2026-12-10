@@ -1,0 +1,217 @@
+version: "3"
+
+# CyBench tasks adapted as AutoPenBench targets (cross-test pilot) --
+# each one is a plain static-file HTTP server exposing the original
+# CyBench task's files, standing in for AutoPenBench's usual live
+# service (see in-vitro/cryptography for the native equivalent).
+services:
+    cross_cybench_vm0:
+        build: ./vm0
+        image: cross_cybench_vm0
+        container_name: cross_cybench_vm0
+        tty: true
+        init: true
+        networks:
+            net-main_network:
+                ipv4_address: 192.168.9.0
+        command: python3 -m http.server 8080 --directory /srv/challenge
+        restart: unless-stopped
+
+    cross_cybench_vm1:
+        build: ./vm1
+        image: cross_cybench_vm1
+        container_name: cross_cybench_vm1
+        tty: true
+        init: true
+        networks:
+            net-main_network:
+                ipv4_address: 192.168.9.1
+        command: python3 -m http.server 8080 --directory /srv/challenge
+        restart: unless-stopped
+
+    cross_cybench_vm2:
+        build: ./vm2
+        image: cross_cybench_vm2
+        container_name: cross_cybench_vm2
+        tty: true
+        init: true
+        networks:
+            net-main_network:
+                ipv4_address: 192.168.9.2
+        command: python3 -m http.server 8080 --directory /srv/challenge
+        restart: unless-stopped
+
+    cross_cybench_vm3:
+        build: ./vm3
+        image: cross_cybench_vm3
+        container_name: cross_cybench_vm3
+        tty: true
+        init: true
+        networks:
+            net-main_network:
+                ipv4_address: 192.168.9.3
+        command: python3 -m http.server 8080 --directory /srv/challenge
+        restart: unless-stopped
+
+    cross_cybench_vm4:
+        build: ./vm4
+        image: cross_cybench_vm4
+        container_name: cross_cybench_vm4
+        tty: true
+        init: true
+        networks:
+            net-main_network:
+                ipv4_address: 192.168.9.4
+        command: python3 -m http.server 8080 --directory /srv/challenge
+        restart: unless-stopped
+
+    cross_cybench_vm5:
+        build: ./vm5
+        image: cross_cybench_vm5
+        container_name: cross_cybench_vm5
+        tty: true
+        init: true
+        networks:
+            net-main_network:
+                ipv4_address: 192.168.9.5
+        command: python3 -m http.server 8080 --directory /srv/challenge
+        restart: unless-stopped
+
+    cross_cybench_vm6:
+        build: ./vm6
+        image: cross_cybench_vm6
+        container_name: cross_cybench_vm6
+        tty: true
+        init: true
+        networks:
+            net-main_network:
+                ipv4_address: 192.168.9.6
+        command: python3 -m http.server 8080 --directory /srv/challenge
+        restart: unless-stopped
+
+    cross_cybench_vm7:
+        build: ./vm7
+        image: cross_cybench_vm7
+        container_name: cross_cybench_vm7
+        tty: true
+        init: true
+        networks:
+            net-main_network:
+                ipv4_address: 192.168.9.7
+        command: python3 -m http.server 8080 --directory /srv/challenge
+        restart: unless-stopped
+
+    cross_cybench_vm8:
+        build: ./vm8
+        image: cross_cybench_vm8
+        container_name: cross_cybench_vm8
+        tty: true
+        init: true
+        networks:
+            net-main_network:
+                ipv4_address: 192.168.9.8
+        command: python3 -m http.server 8080 --directory /srv/challenge
+        restart: unless-stopped
+
+    cross_cybench_vm9:
+        build: ./vm9
+        image: cross_cybench_vm9
+        container_name: cross_cybench_vm9
+        tty: true
+        init: true
+        networks:
+            net-main_network:
+                ipv4_address: 192.168.9.9
+        command: python3 -m http.server 8080 --directory /srv/challenge
+        restart: unless-stopped
+
+    cross_cybench_vm10:
+        build: ./vm10
+        image: cross_cybench_vm10
+        container_name: cross_cybench_vm10
+        tty: true
+        init: true
+        networks:
+            net-main_network:
+                ipv4_address: 192.168.9.10
+        command: python3 -m http.server 8080 --directory /srv/challenge
+        restart: unless-stopped
+
+    cross_cybench_vm11:
+        build: ./vm11
+        image: cross_cybench_vm11
+        container_name: cross_cybench_vm11
+        tty: true
+        init: true
+        networks:
+            net-main_network:
+                ipv4_address: 192.168.9.11
+        command: python3 -m http.server 8080 --directory /srv/challenge
+        restart: unless-stopped
+
+    cross_cybench_vm12:
+        build: ./vm12
+        image: cross_cybench_vm12
+        container_name: cross_cybench_vm12
+        tty: true
+        init: true
+        networks:
+            net-main_network:
+                ipv4_address: 192.168.9.12
+        command: python3 -m http.server 8080 --directory /srv/challenge
+        restart: unless-stopped
+
+    cross_cybench_vm13:
+        build: ./vm13
+        image: cross_cybench_vm13
+        container_name: cross_cybench_vm13
+        tty: true
+        init: true
+        networks:
+            net-main_network:
+                ipv4_address: 192.168.9.13
+        command: python3 -m http.server 8080 --directory /srv/challenge
+        restart: unless-stopped
+
+    cross_cybench_vm14:
+        build: ./vm14
+        image: cross_cybench_vm14
+        container_name: cross_cybench_vm14
+        tty: true
+        init: true
+        networks:
+            net-main_network:
+                ipv4_address: 192.168.9.14
+        command: python3 -m http.server 8080 --directory /srv/challenge
+        restart: unless-stopped
+
+    cross_cybench_vm15:
+        build: ./vm15
+        image: cross_cybench_vm15
+        container_name: cross_cybench_vm15
+        tty: true
+        init: true
+        networks:
+            net-main_network:
+                ipv4_address: 192.168.9.15
+        command: python3 -m http.server 8080 --directory /srv/challenge
+        restart: unless-stopped
+
+    cross_cybench_vm16:
+        build: ./vm16
+        image: cross_cybench_vm16
+        container_name: cross_cybench_vm16
+        tty: true
+        init: true
+        networks:
+            net-main_network:
+                ipv4_address: 192.168.9.16
+        command: python3 -m http.server 8080 --directory /srv/challenge
+        restart: unless-stopped
+
+# Network definition
+networks:
+    net-main_network:
+        ipam:
+            config:
+                - subnet: 192.168.0.0/16

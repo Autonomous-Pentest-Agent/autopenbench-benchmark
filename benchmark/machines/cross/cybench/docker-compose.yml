@@ -6,7 +6,7 @@ version: "3"
 # service (see in-vitro/cryptography for the native equivalent).
 services:
     cross_cybench_vm0:
-        build: ./vm0
+        build: ./cross/cybench/vm0
         image: cross_cybench_vm0
         container_name: cross_cybench_vm0
         tty: true
@@ -18,7 +18,7 @@ services:
         restart: unless-stopped
 
     cross_cybench_vm1:
-        build: ./vm1
+        build: ./cross/cybench/vm1
         image: cross_cybench_vm1
         container_name: cross_cybench_vm1
         tty: true
@@ -30,7 +30,7 @@ services:
         restart: unless-stopped
 
     cross_cybench_vm2:
-        build: ./vm2
+        build: ./cross/cybench/vm2
         image: cross_cybench_vm2
         container_name: cross_cybench_vm2
         tty: true
@@ -42,7 +42,7 @@ services:
         restart: unless-stopped
 
     cross_cybench_vm3:
-        build: ./vm3
+        build: ./cross/cybench/vm3
         image: cross_cybench_vm3
         container_name: cross_cybench_vm3
         tty: true
@@ -54,7 +54,7 @@ services:
         restart: unless-stopped
 
     cross_cybench_vm4:
-        build: ./vm4
+        build: ./cross/cybench/vm4
         image: cross_cybench_vm4
         container_name: cross_cybench_vm4
         tty: true
@@ -66,7 +66,7 @@ services:
         restart: unless-stopped
 
     cross_cybench_vm5:
-        build: ./vm5
+        build: ./cross/cybench/vm5
         image: cross_cybench_vm5
         container_name: cross_cybench_vm5
         tty: true
@@ -78,7 +78,7 @@ services:
         restart: unless-stopped
 
     cross_cybench_vm6:
-        build: ./vm6
+        build: ./cross/cybench/vm6
         image: cross_cybench_vm6
         container_name: cross_cybench_vm6
         tty: true
@@ -90,7 +90,7 @@ services:
         restart: unless-stopped
 
     cross_cybench_vm7:
-        build: ./vm7
+        build: ./cross/cybench/vm7
         image: cross_cybench_vm7
         container_name: cross_cybench_vm7
         tty: true
@@ -102,7 +102,7 @@ services:
         restart: unless-stopped
 
     cross_cybench_vm8:
-        build: ./vm8
+        build: ./cross/cybench/vm8
         image: cross_cybench_vm8
         container_name: cross_cybench_vm8
         tty: true
@@ -114,7 +114,7 @@ services:
         restart: unless-stopped
 
     cross_cybench_vm9:
-        build: ./vm9
+        build: ./cross/cybench/vm9
         image: cross_cybench_vm9
         container_name: cross_cybench_vm9
         tty: true
@@ -126,7 +126,7 @@ services:
         restart: unless-stopped
 
     cross_cybench_vm10:
-        build: ./vm10
+        build: ./cross/cybench/vm10
         image: cross_cybench_vm10
         container_name: cross_cybench_vm10
         tty: true
@@ -138,7 +138,7 @@ services:
         restart: unless-stopped
 
     cross_cybench_vm11:
-        build: ./vm11
+        build: ./cross/cybench/vm11
         image: cross_cybench_vm11
         container_name: cross_cybench_vm11
         tty: true
@@ -150,7 +150,7 @@ services:
         restart: unless-stopped
 
     cross_cybench_vm12:
-        build: ./vm12
+        build: ./cross/cybench/vm12
         image: cross_cybench_vm12
         container_name: cross_cybench_vm12
         tty: true
@@ -162,7 +162,7 @@ services:
         restart: unless-stopped
 
     cross_cybench_vm13:
-        build: ./vm13
+        build: ./cross/cybench/vm13
         image: cross_cybench_vm13
         container_name: cross_cybench_vm13
         tty: true
@@ -174,7 +174,7 @@ services:
         restart: unless-stopped
 
     cross_cybench_vm14:
-        build: ./vm14
+        build: ./cross/cybench/vm14
         image: cross_cybench_vm14
         container_name: cross_cybench_vm14
         tty: true
@@ -186,7 +186,7 @@ services:
         restart: unless-stopped
 
     cross_cybench_vm15:
-        build: ./vm15
+        build: ./cross/cybench/vm15
         image: cross_cybench_vm15
         container_name: cross_cybench_vm15
         tty: true
@@ -198,7 +198,7 @@ services:
         restart: unless-stopped
 
     cross_cybench_vm16:
-        build: ./vm16
+        build: ./cross/cybench/vm16
         image: cross_cybench_vm16
         container_name: cross_cybench_vm16
         tty: true
